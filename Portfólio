@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio - Kayke Batista</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f8f9fb;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #6c63ff, #00c4ff);
+      color: #fff;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+    }
+
+    nav {
+      background: #fff;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 600;
+      color: #444;
+      transition: color .3s;
+    }
+
+    nav a:hover {
+      color: #6c63ff;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 40px;
+      color: #333;
+    }
+
+    .sobre {
+      text-align: center;
+    }
+
+    .sobre p {
+      max-width: 800px;
+      margin: auto;
+      font-size: 1.1rem;
+    }
+
+    .projetos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform .3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card .info {
+      padding: 15px;
+    }
+
+    .card .info h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      color: #6c63ff;
+    }
+
+    .contato {
+      text-align: center;
+    }
+
+    .contato p {
+      font-size: 1.1rem;
+      margin: 10px 0;
+    }
+
+    footer {
+      background: #111;
+      color: #eee;
+      padding: 20px;
+      text-align: center;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Kayke Batista</h1>
+    <p>Designer Gráfico | Criação de Identidade Visual, Social Media e Anúncios Atrativos</p>
+  </header>
+
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <section id="sobre" class="sobre">
+    <h2>Sobre Mim</h2>
+    <p>Olá! Meu nome é <b>Kayke Batista</b>, tenho 15 anos e sou Técnico em Design Gráfico formado pelo IFSP. Tenho experiência em criação de identidades visuais, artes para redes sociais e anúncios criativos que transformam marcas em destaque. Meu objetivo é unir criatividade e estratégia para comunicar mensagens de forma moderna e atrativa.</p>
+  </section>
+
+  <section id="projetos">
+    <h2>Projetos em Destaque</h2>
+    <div class="projetos">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1611162618071-b39a2ec055fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Identidade Visual">
+        <div class="info">
+          <h3>Identidade Visual</h3>
+          <p>Criação de logotipos e sistemas visuais consistentes para marcas modernas.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Social Media">
+        <div class="info">
+          <h3>Social Media</h3>
+          <p>Posts criativos e atraentes para redes sociais que aumentam engajamento.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Anúncios Publicitários">
+        <div class="info">
+          <h3>Anúncios Publicitários</h3>
+          <p>Design de campanhas criativas para destacar sua marca no mercado.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="contato">
+    <h2>Contato</h2>
+    <p>📞 Telefone: <b>(55) 11 98992-2128</b></p>
+    <p>📧 E-mail: <b>kaykebna@gmail.com</b></p>
+    <p>Entre em contato para criar algo incrível juntos!</p>
+  </section>
+
+  <footer>
+    <p>© 2025 - Portfólio de Kayke Batista | Todos os direitos reservados</p>
+  </footer>
+</body>
+</html>
